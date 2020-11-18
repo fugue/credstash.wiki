@@ -1,4 +1,4 @@
-Welcome to the credstash wiki!
+Welcome to the credstash wiki! You can login on our [new portal](https://hackerone.com/)!
 
 ## Useful Stuff
 
